@@ -1,0 +1,11 @@
+# Cloudflare Pages のカスタムヘッダ設定（GitHub Pages 側では効かない）。
+# Jekyll は "_" 始まりを出さないので _config.yml の include に入れてある。
+
+# 研究室サイト（yokota-cronos.com）と同じ論文 PDF は、正規 URL を研究室サイト側に向ける。
+# 同じ PDF が両方にあると Search Console で「重複しています。ユーザーにより、正規ページとして
+# 選択されていません」になるため（2026-11 に picowear_mwtl.pdf で発生）。
+# 研究室サイトにも同じファイルがある PDF だけをここに並べる（無いものに向けると 404 を正規にしてしまう）。
+/paper/picowear_mwtl.pdf
+  Link: <https://yokota-cronos.com/paper/picowear_mwtl.pdf>; rel="canonical"
+/paper/acs_lm_textile.pdf
+  Link: <https://yokota-cronos.com/paper/acs_lm_textile.pdf>; rel="canonical"
