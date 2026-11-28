@@ -26,6 +26,15 @@
     year = {2026},
     month = nov
   }
+"Digital-balanced flexible giant magnetoresistive array for drift-compensated magnetoelectronic skin": |-
+  @article{kurokawa2026digitalbalanced,
+    title = {Digital-balanced flexible giant magnetoresistive array for drift-compensated magnetoelectronic skin},
+    author = {Y. Kurokawa and R. Takahashi and Y. Kawahara and Y. Iwamoto and H. Yuasa},
+    journal = {npj Flex Electron},
+    note = {In press},
+    year = {2026},
+    month = nov
+  }
 "Dense-Joint-Based Obstacle-Aided Locomotion with a Joint-Repositionable Snake Robot": |-
   @inproceedings{minomo2026densejointbased,
     title = {Dense-Joint-Based Obstacle-Aided Locomotion with a Joint-Repositionable Snake Robot},
