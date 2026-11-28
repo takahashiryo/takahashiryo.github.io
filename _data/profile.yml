@@ -93,7 +93,7 @@ research:
     name: "picoRobot"
     image: "robot-skin.jpg"
     # 2-D Relay Resonator Array は床面からの給電なのでロボット側に入れる
-    match: ["robot", "snake", "locomotion", "relay resonator",
+    match: ["robot", "snake", "locomotion", "relay resonator", "magnetoelectronic", "e-skin",
             "ロボット", "プラレール", "中継器", "共振器"]
     ja:
       title: "ワイヤフリーロボティクス・ロボットスキン"
