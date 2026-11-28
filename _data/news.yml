@@ -6,12 +6,6 @@
 # category: award 受賞 / talk 講演 / paper 発表 / media 掲載
 # 中文ページは en を使う（CV と同じ方針）。
 
-- date: "2026-11-28"
-  category: paper
-  image: "npj_gmr_digital_balanced_800.jpg"
-  ja: "黒川、高橋ら（共同筆頭）のドリフト補償型磁気電子皮膚「Digital-balanced flexible GMR array」が npj Flexible Electronics に採録"
-  en: "Digital-balanced flexible GMR array for drift-compensated magnetoelectronic skin (Kurokawa & Takahashi, co-first) accepted to npj Flexible Electronics"
-  url: "https://www.nature.com/npjflexelectron/"
 - date: "2026-10-12"
   category: paper
   image: "logo-ubicomp-iswc-2026.png"
