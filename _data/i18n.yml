@@ -84,7 +84,7 @@ ja:
     media: "メディア"
   award_note: "受賞"
   contact_lead: "共同研究・取材・講演のご依頼はメールにてご連絡ください。"
-  contact_note: "海外からのインターンは受け入れておりません。"
+  contact_note: "海外からのインターンは受け入れておりません（学会でのトーク後、あるいは知り合いの研究室からの場合は可）。"
   updated: "最終更新"
 
 en:
@@ -170,7 +170,7 @@ en:
     media: "Media"
   award_note: "Award"
   contact_lead: "Please reach out by email for collaborations, press enquiries, or invited talks."
-  contact_note: "We do not accept international internship applications."
+  contact_note: "We do not accept international internship applications, except after meeting at a conference talk or through a lab we already know."
   updated: "Last updated"
 
 zh:
@@ -256,5 +256,5 @@ zh:
     media: "媒体"
   award_note: "获奖"
   contact_lead: "如有合作研究、媒体采访或演讲邀请，请通过邮件与我联系。"
-  contact_note: "不接收海外实习申请。"
+  contact_note: "不接收海外实习申请（在学会报告后交流过，或来自熟识的研究室者除外）。"
   updated: "最后更新"
