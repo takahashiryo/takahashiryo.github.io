@@ -93,7 +93,7 @@ research:
     name: "picoRobot"
     image: "robot-skin.jpg"
     # 2-D Relay Resonator Array は床面からの給電なのでロボット側に入れる
-    match: ["robot", "snake", "locomotion", "relay resonator", "magnetoelectronic", "e-skin",
+    match: ["robot", "snake", "locomotion", "relay resonator",
             "ロボット", "プラレール", "中継器", "共振器"]
     ja:
       title: "ワイヤフリーロボティクス・ロボットスキン"
@@ -120,7 +120,9 @@ research:
     name: "picoTronics"
     image: "digital-fabrication.jpg"
     video_first: ["eBqJG65DhPQ"]     # 詳細ページ上部の動画で先頭に出すもの（YouTube の動画ID）。Cuttable WPT Sheet
+    # GMR アレイの電子皮膚（npj Flex Electron 2026）は作り方の研究としてこちらに入れる
     match: ["cuttable", "3d-printing", "plug-n-play", "prototyping", "pneumodule",
+            "magnetoresistive", "magnetoelectronic",
             "3d印刷", "水溶性", "切断"]
     ja:
       title: "custom-made IoT・HCI"
