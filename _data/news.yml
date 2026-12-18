@@ -6,6 +6,12 @@
 # category: award 受賞 / talk 講演 / paper 発表 / media 掲載
 # 中文ページは en を使う（CV と同じ方針）。
 
+- date: "2026-12-02"
+  category: award
+  image: "rising2026_ido_poster_award_800.jpg"
+  ja: "井戸（はこだて未来大）、石田、高橋が電子情報通信学会 RISING 2026 にて優秀ポスター発表賞を受賞"
+  en: "Best Poster Presentation Award at IEICE RISING 2026 (with S. Ido and S. Ishida)"
+  url: "https://www.ieice.org/cs/rising/jpn/award.html#awards"
 - date: "2026-10-12"
   category: paper
   image: "logo-ubicomp-iswc-2026.png"
