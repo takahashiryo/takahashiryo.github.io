@@ -47,7 +47,7 @@ def ymd(s):
 
 def write(name, cols, rows):
     with (OUT / name).open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols, quoting=csv.QUOTE_ALL)
+        w = csv.DictWriter(f, fieldnames=cols, quoting=csv.QUOTE_ALL, restval="")
         w.writeheader()
         w.writerows(rows)
     print(f"{name}: {len(rows)} 件")
@@ -128,8 +128,9 @@ def build_grants():
     write("grants.csv", list(rows[0].keys()), rows)
 
 
+# media はメディア掲載の URL（スペース区切りで複数可）。cronos_web の media 列と同じ形式
 PUB_COLS = ["year", "month", "day", "type", "authors", "title", "venue", "detail",
-            "place", "award", "url", "doi", "note", "reviewed", "sortkey"]
+            "place", "award", "url", "doi", "note", "reviewed", "media", "sortkey"]
 
 
 def build_media():

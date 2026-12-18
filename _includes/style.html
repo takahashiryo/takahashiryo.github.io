@@ -292,6 +292,17 @@
   .pill:hover { background: var(--blue); color: #fff; text-decoration: none; }
   button.pill { font-family: inherit; font-size: 0.66em; line-height: inherit; border: 0; margin: 0; appearance: none; cursor: pointer; }
   .pill.is-open { background: var(--blue); color: #fff; }
+  /* Media ピル。複数の記事を「Media ▾」1つにまとめ、クリックで媒体を選ぶ（cronos_web と同じ） */
+  .pub-media { position: relative; display: inline-flex; }
+  .pub-media-menu {
+    position: absolute; top: calc(100% + 4px); left: 0; z-index: 30;
+    display: flex; flex-direction: column; min-width: 150px; padding: 0.3em 0;
+    background: #fff; border: 1px solid #d6dbe1; border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.13);
+  }
+  .pub-media-menu[hidden] { display: none !important; }
+  .pub-media-menu a { white-space: nowrap; padding: 0.4em 0.95em; font-size: 0.8em; color: var(--ink); }
+  .pub-media-menu a:hover { background: #eef3fb; color: var(--blue); text-decoration: none; }
   .bibtex {
     margin: 0.6em 0 0; padding: 0.7em 0.9em; font-size: 0.74em; line-height: 1.6;
     white-space: pre-wrap; word-break: break-all; background: #f6f8fa; border: 1px solid var(--line); border-radius: 6px;

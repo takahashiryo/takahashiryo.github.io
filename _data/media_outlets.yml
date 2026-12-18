@@ -1,0 +1,14 @@
+# メディア掲載のホスト名 → 媒体名。論文の「Media ▾」メニューの表記に使う。
+# 無いホストは pub_entry.html がホスト名の先頭（例 techxplore.com → Techxplore）から作る。
+# キーは www. を除いた小文字のホスト名。
+"wired.jp": "WIRED"
+"techxplore.com": "Tech Xplore"
+"gizmodo.com": "Gizmodo"
+"livescience.com": "Live Science"
+"theprimary.com": "Primary"
+"ascii.jp": "ASCII.jp"
+"moguravr.com": "Mogura VR"
+"nazology.kusuguru.co.jp": "Nazology"
+"itmedia.co.jp": "ITmedia"
+"jst.go.jp": "JST"
+"t.u-tokyo.ac.jp": "東京大学"

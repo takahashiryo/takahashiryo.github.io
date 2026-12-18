@@ -161,6 +161,24 @@
     btn.setAttribute('aria-expanded', pre.hidden ? 'false' : 'true');
   });
 
+  /* Media ピル。「Media ▾」で媒体メニューを開閉し、外側クリックや他のメニューを開いたら閉じる */
+  document.addEventListener('click', function (e) {
+    var tog = e.target.closest && e.target.closest('.pub-media-toggle');
+    document.querySelectorAll('.pub-media').forEach(function (wrap) {
+      var t = wrap.querySelector('.pub-media-toggle');
+      var menu = wrap.querySelector('.pub-media-menu');
+      if (!menu || t === tog) return;
+      menu.hidden = true;
+      if (t) { t.setAttribute('aria-expanded', 'false'); t.classList.remove('is-open'); }
+    });
+    if (!tog) return;
+    var menu = tog.parentNode.querySelector('.pub-media-menu');
+    if (!menu) return;
+    menu.hidden = !menu.hidden;
+    tog.classList.toggle('is-open', !menu.hidden);
+    tog.setAttribute('aria-expanded', menu.hidden ? 'false' : 'true');
+  });
+
   /* 一覧ページの種別フィルタ。head で走るわけではないが委譲で統一しておく */
   document.addEventListener('click', function (e) {
     var btn = e.target.closest && e.target.closest('.filter-btn');
