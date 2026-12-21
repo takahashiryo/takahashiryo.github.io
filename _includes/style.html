@@ -201,6 +201,11 @@
     flex: 0 0 1.1em; color: var(--faint); font-variant-numeric: tabular-nums;
   }
   .theme-pubs li > span.theme-pub-body { min-width: 0; }
+  /* 題名は2行まで。はみ出す分は末尾を「…」で省略（title 属性に全文） */
+  .theme-pub-title {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
   .theme-pubs li + li { margin-top: 0.6em; }
   .theme-pubs a { color: var(--ink); }
   .theme-pubs a:hover { color: var(--blue); }

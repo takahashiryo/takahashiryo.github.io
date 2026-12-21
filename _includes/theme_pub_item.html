@@ -1,11 +1,14 @@
 {%- comment %} 研究テーマカードに出す論文1件（theme_pubs.html から2箇所で使う） {%- endcomment -%}
 {%- assign p = include.p -%}
 <li><span class="theme-pub-body">
+  {%- comment %} 題名は2行まで。収まらない分は CSS（.theme-pub-title の line-clamp）で「…」に省略する {%- endcomment -%}
+  <span class="theme-pub-title" title="{{ p.title | escape }}">
   {%- if p.url contains "http" -%}
     <a href="{{ p.url }}" target="_blank" rel="noopener">{% include title_fmt.html text=p.title %}</a>
   {%- else -%}
     {% include title_fmt.html text=p.title %}
   {%- endif -%}
+  </span>
   {%- comment %} カードは幅が狭いので、ここだけ venue_short.yml で短くする {% endcomment -%}
   {%- assign venue = site.data.venue_short[p.venue] | default: p.venue -%}
   <span class="theme-pub-meta">{{ venue | escape | truncate: 48 }}, {{ p.year }}</span>

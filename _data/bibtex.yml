@@ -26,6 +26,15 @@
     year = {2026},
     month = nov
   }
+"Large-scale near-field power and data networking with machine-knittable meander electronic textiles": |-
+  @article{takahashi2026largescale,
+    title = {Large-scale near-field power and data networking with machine-knittable meander electronic textiles},
+    author = {R. Takahashi and C. Han and W. Yukita and T. Sasatani and J. S. Ho and A. Noda and T. Someya and T. Yokota and Y. Kawahara},
+    journal = {npj Flex Electron},
+    note = {In press},
+    year = {2027},
+    month = jan
+  }
 "Digital-balanced flexible giant magnetoresistive array for drift-compensated magnetoelectronic skin": |-
   @article{kurokawa2026digitalbalanced,
     title = {Digital-balanced flexible giant magnetoresistive array for drift-compensated magnetoelectronic skin},
