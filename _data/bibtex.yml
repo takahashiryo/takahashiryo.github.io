@@ -154,15 +154,6 @@
     month=Aug,
     pages={88–93}
   }
-"無線で給電・通信ができる衣服を実現 多彩なウエアラブルデバイス活用に道": |-
-  @article{高橋2026x,
-    title = {無線で給電・通信ができる衣服を実現 多彩なウエアラブルデバイス活用に道},
-    author = {高橋亮},
-    journal = {JSTnews},
-    note = {8月号},
-    year = {2026},
-    month = aug
-  }
 "Near-field power and data networking via meandered e-textiles for continuous, large-scale BodyNet": |-
   @article{Takahashi_2026,
     title={Near-Field Power and Data Networking via Meandered E-Textiles for Continuous, Large-Scale BodyNet},
