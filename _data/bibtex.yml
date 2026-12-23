@@ -88,6 +88,8 @@
     title = {Collisionless Multi-Tag NFC Sensing for Indoor Activity Recognition Using Meander E-Textiles},
     author = {S. Ido and K. Tanaka and R. Maeda and R. Takahashi and A. Noda and S. Ishida},
     booktitle = {Proc. of ACM UbiComp 2026},
+    pages = {2317-2318},
+    doi = {10.1145/3798063.3839219},
     note = {Intelligent Soft Wearables Workshop},
     address = {Shanghai, China},
     year = {2026},
@@ -98,17 +100,21 @@
     title = {Flexible NFC wristband for ultralow-power ring-to-wristband interaction},
     author = {H. Yamamoto and Y. Li and Y. Kawahara and R. Takahashi},
     booktitle = {Proc. of ACM UbiComp 2026},
+    pages = {2312-2313},
+    doi = {10.1145/3798063.3839217},
     note = {Intelligent Soft Wearables Workshop},
     address = {Shanghai, China},
     year = {2026},
     month = oct
   }
-"Intelligent Soft Wearables: Bridging Disciplines Towards Soft Wearables for Everyone, Everywhere": |-
+"Intelligent Soft Wearables: Integrating Imperceptible Interfaces": |-
   @inproceedings{honnet2026intelligent,
-    title = {Intelligent Soft Wearables: Bridging Disciplines Towards Soft Wearables for Everyone, Everywhere},
+    title = {Intelligent Soft Wearables: Integrating Imperceptible Interfaces},
     author = {C. Honnet and T. C. Yu and R. Takahashi and T. Cheng and C. Zhang and Y. Kawahara and Y. Luo and I. Wicaksono and J. Paradiso},
     booktitle = {Proc. of ACM UbiComp 2026},
-    note = {To appear},
+    pages = {2299-2302},
+    doi = {10.1145/3798063.3839755},
+    note = {Intelligent Soft Wearables Workshop},
     address = {Shanghai, China},
     year = {2026},
     month = oct
