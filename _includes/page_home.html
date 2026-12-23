@@ -78,7 +78,8 @@
 <section id="publications">
   {% include sechead.html title=t.sec.publications en="Publications" lang=lang %}
   <p class="author-note">{{ t.author_note }}</p>
-  {% include pub_list.html lang=lang limit=site.home_pub_limit %}
+  {%- comment %} with_media=true で絞り込みタブに「メディア」が加わる（CV と同じ） {% endcomment -%}
+  {% include pub_list.html lang=lang limit=site.home_pub_limit with_media=true %}
   {%- comment %} タブを選ぶと、リンク先が CV のその種別の見出しに変わる（JS） {% endcomment -%}
   <p class="more"><a id="more-pubs" href="{{ home | append: 'cv/#pub-journal' | relative_url }}">{{ t.more_publications }} →</a></p>
 </section>
@@ -88,18 +89,3 @@
   {% include award_list.html lang=lang limit=site.home_award_limit %}
   <p class="more"><a href="{{ home | append: 'cv/' | relative_url }}">{{ t.more_awards }} →</a></p>
 </section>
-
-{%- if site.data.media and site.data.media.size > 0 %}
-<section id="media">
-  {% include sechead.html title=t.sec.media en="Media" lang=lang %}
-  {%- comment %} メディア掲載の新しい順。全件は CV のメディア掲載の見出しへ {% endcomment -%}
-  <div class="pub-list">
-  {%- for p in site.data.media limit: site.home_media_limit -%}
-    {% include pub_entry.html p=p t=t thumb=true %}
-  {%- endfor -%}
-  </div>
-  {%- if site.data.media.size > site.home_media_limit %}
-  <p class="more"><a href="{{ home | append: 'cv/#pub-media' | relative_url }}">{{ t.more_media }} →</a></p>
-  {%- endif %}
-</section>
-{%- endif %}
