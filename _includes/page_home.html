@@ -30,7 +30,9 @@
       {%- comment %} 研究の一言（lead）と経歴（bio）を1つの段落にまとめている。
            lead は meta description と og:description でも使うので、
            i18n.yml では別のままにしてある。 {% endcomment -%}
-      <p><strong class="lead-open">{{ t.lead_open | strip }}</strong>{{ t.lead_rest | strip }}{{ t.bio | strip }}</p>
+      {%- comment %} 英語は文と文の間に空白が要る（日本語・中国語は不要） {% endcomment -%}
+      {%- assign sep = "" -%}{%- if lang == 'en' -%}{%- assign sep = " " -%}{%- endif -%}
+      <p><strong class="lead-open">{{ t.lead_open | strip }}</strong>{{ sep }}{{ t.lead_rest | strip }}{{ sep }}{{ t.bio | strip }}</p>
       {%- comment %} 連絡先は独立した節にせず、概要の文章の下に置く {% endcomment -%}
       <p class="contact-line">{{ t.contact_lead }}<br>
         <!--email_off--><a href="mailto:{{ pr.email }}">{{ pr.email }}</a><!--/email_off--><br>
