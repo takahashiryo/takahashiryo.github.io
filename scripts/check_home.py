@@ -12,7 +12,7 @@ import sys
 
 LIMIT = 10        # _config.yml の home_pub_limit
 AWARDS = 6        # 同 home_award_limit
-SETS = 9          # All + Selected + 種別7つ（workshop は organized と同じ組）
+SETS = 10         # All + Selected + 種別8つ（workshop は organized と同じ組。media はメディア掲載）
 
 ENTRY = r'class="entry[ "]'
 
