@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""researchmap の公開 API から CV 用データ（学歴・職歴・研究費・メディア掲載）を作る。
+"""researchmap の公開 API から CV 用データ（学歴・職歴・委員歴・研究費・メディア掲載）を作る。
 
     python3 scripts/build_cv.py [researchmap-json-dir]
 
@@ -85,6 +85,32 @@ def build_experience():
         })
     rows.sort(key=lambda r: r["sortkey"], reverse=True)
     write("experience.csv", list(rows[0].keys()), rows)
+
+
+def build_committee():
+    """委員歴（researchmap の committee_memberships）。終了が無いものは to を空にする。
+    API が取れない・0 件のときは既存の committee.csv を残す。"""
+    try:
+        items = load("committee_memberships")
+    except Exception as e:  # noqa: BLE001
+        print(f"committee_memberships: 取得失敗（{e}）。committee.csv はそのまま")
+        return
+    rows = []
+    for e in items:
+        fy, fm = ym(e.get("from_date")); ty, tm = ym(e.get("to_date"))
+        rows.append({
+            "from": f"{fy}.{fm}" if fm else fy, "to": f"{ty}.{tm}" if tm else ty,
+            "sortkey": f"{fy}{fm or '01'}",
+            "organization_ja": pick(e.get("association"), "ja", "en"),
+            "organization_en": pick(e.get("association"), "en", "ja"),
+            "role_ja": pick(e.get("committee_name"), "ja", "en"),
+            "role_en": pick(e.get("committee_name"), "en", "ja"),
+        })
+    if not rows:
+        print("committee_memberships: 0 件。committee.csv はそのまま")
+        return
+    rows.sort(key=lambda r: r["sortkey"], reverse=True)
+    write("committee.csv", list(rows[0].keys()), rows)
 
 
 ROLE = {"principal_investigator": ("研究代表者", "Principal Investigator"),
@@ -216,6 +242,7 @@ def add_sortkey(name):
 if __name__ == "__main__":
     build_education()
     build_experience()
+    build_committee()
     build_grants()
     build_media()
     build_patents()

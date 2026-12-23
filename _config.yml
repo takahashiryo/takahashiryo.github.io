@@ -20,6 +20,7 @@ languages            : ["ja", "en", "zh"]
 home_pub_limit       : 10
 home_news_limit      : 10
 home_award_limit     : 6
+home_media_limit     : 5
 home_talk_limit      : 5
 
 # _redirects は Cloudflare Pages 用。Jekyll は "_" 始まりを出さないのでここに並べる

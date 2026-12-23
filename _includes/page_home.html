@@ -89,4 +89,17 @@
   <p class="more"><a href="{{ home | append: 'cv/' | relative_url }}">{{ t.more_awards }} →</a></p>
 </section>
 
-
+{%- if site.data.media and site.data.media.size > 0 %}
+<section id="media">
+  {% include sechead.html title=t.sec.media en="Media" lang=lang %}
+  {%- comment %} メディア掲載の新しい順。全件は CV のメディア掲載の見出しへ {% endcomment -%}
+  <div class="pub-list">
+  {%- for p in site.data.media limit: site.home_media_limit -%}
+    {% include pub_entry.html p=p t=t thumb=true %}
+  {%- endfor -%}
+  </div>
+  {%- if site.data.media.size > site.home_media_limit %}
+  <p class="more"><a href="{{ home | append: 'cv/#pub-media' | relative_url }}">{{ t.more_media }} →</a></p>
+  {%- endif %}
+</section>
+{%- endif %}

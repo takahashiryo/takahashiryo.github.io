@@ -26,6 +26,14 @@
   <p class="row"><span class="no">{{ forloop.index }}.</span><span class="when">{{ e.from }}–{{ e.to }}</span>　<span class="ttl">{{ aff }}</span>{% if job != "" %}　<span class="sub">{{ job }}</span>{% endif %}</p>
 {%- endfor -%}
 
+<h2>{{ t.sec.committee }}</h2>
+{%- for e in site.data.committee -%}
+  {%- capture org %}{% include term.html ja=e.organization_ja en=e.organization_en lang=lang %}{% endcapture -%}
+  {%- capture role %}{% include term.html ja=e.role_ja en=e.role_en lang=lang %}{% endcapture -%}
+  {%- if e.to == "" %}{% assign to = t.present %}{% else %}{% assign to = e.to %}{% endif -%}
+  <p class="row"><span class="no">{{ forloop.index }}.</span><span class="when">{% if e.from == to %}{{ e.from }}{% else %}{{ e.from }}–{{ to }}{% endif %}</span>　<span class="ttl">{{ org }}</span>{% if role != "" %}　<span class="sub">{{ role }}</span>{% endif %}</p>
+{%- endfor -%}
+
 <h2>{{ t.sec.grants }}</h2>
 {%- for g in site.data.grants -%}
   {%- capture ti %}{% include term.html ja=g.title_ja en=g.title_en lang=lang %}{% endcapture -%}

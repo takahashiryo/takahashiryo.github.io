@@ -1,0 +1,17 @@
+{%- assign lang = include.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+<div class="cv-list">
+{%- for e in site.data.committee -%}
+  {%- capture org %}{% include term.html ja=e.organization_ja en=e.organization_en lang=lang %}{% endcapture -%}
+  {%- capture role %}{% include term.html ja=e.role_ja en=e.role_en lang=lang %}{% endcapture -%}
+  {%- comment %} to が空なら継続中 {% endcomment -%}
+  {%- if e.to == "" %}{% assign to = t.present %}{% else %}{% assign to = e.to %}{% endif -%}
+  <div class="entry" data-type="committee">
+    <div class="entry-mark"><span class="cv-when">{% if e.from == to %}{{ e.from }}{% else %}{{ e.from }}–{{ to }}{% endif %}</span></div>
+    <div class="entry-body">
+      <div class="entry-title">{{ org }}</div>
+      {%- if role != "" %}<div class="entry-venue">{{ role }}</div>{% endif -%}
+    </div>
+  </div>
+{%- endfor -%}
+</div>
