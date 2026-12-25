@@ -68,6 +68,7 @@ research:
       - "picoRing mouse: ultra-low-power ring-based wireless tinymouse"
       - "picoRing: battery-free rings for subtle thumb-to-index input"
       - "TelemetRing: A Batteryless and Wireless Ring-Shaped Keyboard using Passive Inductive Telemetry"
+      - "Body-scale NFC for wearables: human-centric body-scale NFC networking for ultra-low-power wearable devices (Demo of UTokyo Kawahara Lab 2025)"
     match: ["picoring", "telemetring", "wristband", "ring-based", "ring mouse",
             "ring controller", "tinymouse", "thumb-to-index", "rings",
             "指輪", "リストバンド", "マウス", "キーボード"]
@@ -92,6 +93,9 @@ research:
   - id: "robot-skin"
     name: "picoRobot"
     image: "robot-skin.jpg"
+    # カードの自動選択から外す論文（関連論文の件数には数える）
+    card_skip:
+      - "Topology Construction Protocol for Wireless Power Transfer System with a 2-D Relay Resonator Array"
     # 2-D Relay Resonator Array は床面からの給電なのでロボット側に入れる
     match: ["robot", "snake", "locomotion", "relay resonator",
             "ロボット", "プラレール", "中継器", "共振器"]

@@ -25,6 +25,7 @@
     profile.yml に card_pubs（論文タイトルの並び）があれば、まずその順に出す。
     同じ題名の行が複数あるとき（本会議とデモなど）は最初の1件だけ。
     card_pubs が limit に足りなければ、残りは下の自動選択で（card_pubs と重複しないよう）埋める。
+    card_skip（題名の並び）にある論文は自動選択に出さない（件数には数える）。
   {% endcomment -%}
   {%- for ct in r.card_pubs -%}
     {%- assign done = false -%}
@@ -41,6 +42,7 @@
     {%- if shown < limit and p.reviewed == "yes" -%}
       {%- assign pinned = false -%}
       {%- if r.card_pubs and r.card_pubs contains p.title -%}{%- assign pinned = true -%}{%- endif -%}
+      {%- if r.card_skip and r.card_skip contains p.title -%}{%- assign pinned = true -%}{%- endif -%}
       {%- capture hit %}{% include pub_match.html p=p r=r skip_ja=true %}{% endcapture -%}
       {%- if hit contains "1" and pinned == false -%}
         {%- assign shown = shown | plus: 1 -%}
@@ -53,6 +55,7 @@
     {%- if shown < limit and p.reviewed != "yes" -%}
       {%- assign pinned = false -%}
       {%- if r.card_pubs and r.card_pubs contains p.title -%}{%- assign pinned = true -%}{%- endif -%}
+      {%- if r.card_skip and r.card_skip contains p.title -%}{%- assign pinned = true -%}{%- endif -%}
       {%- capture hit %}{% include pub_match.html p=p r=r skip_ja=true %}{% endcapture -%}
       {%- if hit contains "1" and pinned == false -%}
         {%- assign shown = shown | plus: 1 -%}
