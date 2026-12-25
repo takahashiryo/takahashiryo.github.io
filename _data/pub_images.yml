@@ -4,6 +4,7 @@
 #
 # 出所は cronos_web/images/publications と、このサイトの images/news・images/research。
 # ★ = その論文そのものの図ではなく、同じ装置・同じ企画の図を流用したもの。
+# onwall_swarm_demo.gif は動く GIF（デモ動画 OnWall_Swarm_40s_preview.mp4 の 4 秒以降を 2 倍速・8fps・400px 幅に。cronos_web と同じ素材）。
 
 "picoRing dual: ultralow-power bimanual ring controllers for everyday AR": "/images/publications/picoring_dual.jpg"
 "Machine-knittable, Magnetically-Plug-n-Play E-Textile Prototyping": "/images/publications/machine_knittable_eknit.jpg"
@@ -36,3 +37,4 @@
 "3D-printing water-soluble channels filled with liquid metal for recyclable and cuttable wireless power sheet": "/images/publications/recyclable_wpt_sheet_800.jpg"
 "PneuModule: Using Inflatable Pin Arrays for Reconfigurable Physical Controls on Pressure-Sensitive Touch Surfaces": "/images/publications/pneumodule_800.jpg"
 "Twin Meander Coil: Sensitive Readout of Battery-free On-body Wireless Sensors Using Body-scale Meander Coils": "/images/publications/twin_meander_coil_800.jpg"
+"On-Wall Wirelessly Chargeable Robot Swarms for Long-Term Indoor Visual Intelligence": "/images/publications/onwall_swarm_demo.gif"
