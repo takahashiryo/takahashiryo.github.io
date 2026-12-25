@@ -28,7 +28,7 @@
 # ★ が付いているものは、その論文そのものの図ではなく、同じ装置・同じ系列の図の流用。
 "picoRing mouse:極低電力な指輪型無線マウス": "/images/publications/picoring_mouse_ieej.jpg"
 "Joint-repositionable Inner-wireless Planar Snake Robot": "/images/publications/ral_snake_fig1_800.jpg"
-"Friction Jointing of Distributed Rigid Capacitors to Stretchable Liquid Metal Coil for Full-Body Wireless Charging Clothing": "/images/publications/acs_lm_textile_arm_800.jpg"   # ★ 同じ摩擦接合の図
+"Friction Jointing of Distributed Rigid Capacitors to Stretchable Liquid Metal Coil for Full-Body Wireless Charging Clothing": "/images/publications/mems2025_friction_jointing_800.jpg"   # MEMS 2025 論文の図2（cronos_web と同じ素材）。以前は ACS 論文の写真の使い回し接合の図
 "Plug-n-play e-knit: prototyping large-area e-textiles using machine-knitted magnetically-repositionable sensor networks": "/images/publications/machine_knittable_eknit.jpg"   # ★ 同じ系列
 "Meander Coil++: A Body-scale Wireless Power Transmission using Safe-to-body and Energy-efficient Transmitter Coil": "/images/publications/meander_coil_pp.jpg"   # Meander Coil++ の服でスマホを充電する写真（e-textile.jpg は Full-body NFC なので使わない）
 "Meander Coil++:継続的なウェアラブルコンピューティングのための衣類全面での安全で高効率な無線給電": "/images/publications/meander_coil_pp.jpg"
