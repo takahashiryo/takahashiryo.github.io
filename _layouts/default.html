@@ -291,6 +291,9 @@
         var base = more.getAttribute('href').split('#')[0];
         var anchor = set === 'all' ? 'publications' : (set === 'selected' ? 'pub-journal' : 'pub-' + set);
         more.setAttribute('href', base + '#' + anchor);
+        /* メディアのタブでは「すべてのメディア掲載」、それ以外は「すべての論文」 */
+        var label = set === 'media' ? more.getAttribute('data-label-media') : more.getAttribute('data-label');
+        if (label) more.textContent = label + ' →';
       }
     });
   });
