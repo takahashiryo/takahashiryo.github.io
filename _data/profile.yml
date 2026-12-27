@@ -62,7 +62,7 @@ research:
   - id: "low-power-wearable"
     name: "picoAccessory"
     image: "low-power-wearable.jpg"
-    # トップのカードに出す代表論文（題名は publications.csv と完全一致）。足りない分は新しい順に自動で埋めて5件
+    # トップのカードに出す代表論文（題名は publications.csv と完全一致）。足りない分は自動で埋めて5件。表示はここの並びではなく新しい順
     card_pubs:
       - "picoRing dual: ultralow-power bimanual ring controllers for everyday AR"
       - "picoRing mouse: ultra-low-power ring-based wireless tinymouse"

@@ -1,5 +1,5 @@
 {%- comment %}
-  研究テーマ1つに対する関連論文。件数は全部を数え、出すのは include.limit 件だけ。
+  研究テーマ1つに対する関連論文。件数は全部を数え、出すのは include.limit 件だけ（新しい順）。
   出す分は査読ありを優先し、足りなければ査読なしで埋める（解説記事だけが
   並ぶのを避けるため）。Liquid には配列への追加が無いので、判定
   （pub_match.html）を数える用・査読あり用・穴埋め用で3周ぶん回している。
@@ -21,11 +21,14 @@
   <div class="theme-pubs-head">{{ t.related_count | replace: "%n", total }}</div>
   <ul>
   {%- assign shown = 0 -%}
+  {%- assign sep = "|||" -%}
+  {%- assign picked = sep -%}
   {%- comment %}
-    profile.yml に card_pubs（論文タイトルの並び）があれば、まずその順に出す。
-    同じ題名の行が複数あるとき（本会議とデモなど）は最初の1件だけ。
-    card_pubs が limit に足りなければ、残りは下の自動選択で（card_pubs と重複しないよう）埋める。
+    出す論文の選び方: profile.yml に card_pubs（論文タイトルの並び）があればまずそれを採り、
+    limit に足りなければ下の自動選択で（card_pubs と重複しないよう）埋める。
     card_skip（題名の並び）にある論文は自動選択に出さない（件数には数える）。
+    選んだ題名は picked に貯めておき、最後に publications.csv の並び（新しい順）でまとめて出す。
+    同じ題名の行が複数あるとき（本会議とデモなど）は最初の1件だけ。
   {% endcomment -%}
   {%- for ct in r.card_pubs -%}
     {%- assign done = false -%}
@@ -33,7 +36,7 @@
       {%- if done == false and p.title == ct -%}
         {%- assign done = true -%}
         {%- assign shown = shown | plus: 1 -%}
-        {% include theme_pub_item.html p=p %}
+        {%- assign picked = picked | append: p.title | append: sep -%}
       {%- endif -%}
     {%- endfor -%}
   {%- endfor -%}
@@ -46,7 +49,7 @@
       {%- capture hit %}{% include pub_match.html p=p r=r skip_ja=true %}{% endcapture -%}
       {%- if hit contains "1" and pinned == false -%}
         {%- assign shown = shown | plus: 1 -%}
-        {% include theme_pub_item.html p=p %}
+        {%- assign picked = picked | append: p.title | append: sep -%}
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
@@ -59,8 +62,16 @@
       {%- capture hit %}{% include pub_match.html p=p r=r skip_ja=true %}{% endcapture -%}
       {%- if hit contains "1" and pinned == false -%}
         {%- assign shown = shown | plus: 1 -%}
-        {% include theme_pub_item.html p=p %}
+        {%- assign picked = picked | append: p.title | append: sep -%}
       {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- comment %} 選んだものを新しい順（CSV の並び）で出す。出した題名は picked から外して重複を防ぐ {% endcomment -%}
+  {%- for p in site.data.publications -%}
+    {%- assign key = sep | append: p.title | append: sep -%}
+    {%- if picked contains key -%}
+      {%- assign picked = picked | replace: key, sep -%}
+      {% include theme_pub_item.html p=p %}
     {%- endif -%}
   {%- endfor -%}
   </ul>
