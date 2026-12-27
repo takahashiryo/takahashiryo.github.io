@@ -738,3 +738,19 @@
     year = {2018},
     month = mar
   }
+"picoRing: Ultralow-Power Smartrings via Ring-to-Wristband Near-Field Inductive Links": |-
+  @misc{takahashi2027picoring,
+    title = {picoRing: Ultralow-Power Smartrings via Ring-to-Wristband Near-Field Inductive Links},
+    author = {Ryo Takahashi and Masaaki Fukumoto and Yifan Li and Hideaki Yamamoto and Yoshihiro Kawahara},
+    howpublished = {Preprint},
+    year = {2027},
+    month = jan
+  }
+"Low-power Smartrings for Smart Glasses: From Commercial to Prototype Rings": |-
+  @misc{takahashi2027smartrings,
+    title = {Low-power Smartrings for Smart Glasses: From Commercial to Prototype Rings},
+    author = {Ryo Takahashi and Yoshihiro Kawahara},
+    howpublished = {Preprint},
+    year = {2027},
+    month = jan
+  }
