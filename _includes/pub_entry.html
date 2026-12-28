@@ -63,6 +63,8 @@
 {%- comment %} 手元で公開する PDF は _data/pdf.yml（タイトル→パス）で持つ {% endcomment -%}
 {%- assign pdf = site.data.pdf[p.title] -%}
 {%- assign yt = site.data.youtube[p.title] -%}
+{%- comment %} 論文に付随する計算ツールは _data/tools.yml（タイトル→URL）。「Calculator」ピル {% endcomment -%}
+{%- assign tool = site.data.tools[p.title] -%}
 {%- comment %} BibTeX は _data/bibtex.yml（scripts/build_bibtex.py が生成）。ピルで折りたたみ表示 {% endcomment -%}
 {%- assign bib = site.data.bibtex[p.title] -%}
 {%- comment %}
@@ -121,9 +123,10 @@
     </div>
     {%- endif -%}
     {%- if p.award != "" %}<div class="entry-award">{{ p.award | escape }}</div>{% endif -%}
-    {%- if doi != "" or arx or pdf or yt or bib or mlist.size > 0 -%}
+    {%- if doi != "" or arx or pdf or tool or yt or bib or mlist.size > 0 -%}
     <div class="entry-links">
       {%- if pdf %}<a class="pill" href="{{ pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif -%}
+      {%- if tool %}<a class="pill" href="{{ tool }}" target="_blank" rel="noopener">Calculator</a>{% endif -%}
       {%- if doi != "" %}<a class="pill" href="https://doi.org/{{ doi }}" target="_blank" rel="noopener">DOI</a>{% endif -%}
       {%- if arx %}<a class="pill" href="{{ arx }}" target="_blank" rel="noopener">arXiv</a>{% endif -%}
       {%- if yt %}<a class="pill" href="{{ yt }}" target="_blank" rel="noopener">YouTube</a>{% endif -%}
