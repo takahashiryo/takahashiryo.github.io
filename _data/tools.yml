@@ -1,3 +1,6 @@
-# タイトル → 論文に付随する計算ツールなどの URL。「Calculator」ピルで PDF の横に出る。
+# タイトル → 論文に付随する計算ツールなどへのリンク。「Calculator」ピルで PDF の横に出る。
 # 研究室サイト側で原稿と一緒に更新されるので、コピーを置かずリンクにする。
-"Closed-Form Model of Meander E-textiles for Body-scale Wireless Power and Data Networking": "https://yokota-cronos.com/tools/meander-calculator/"
+# 値は URL の文字列か、url と title（リンクの title / aria-label。検索向けにツール名を入れる）の組。
+"Closed-Form Model of Meander E-textiles for Body-scale Wireless Power and Data Networking":
+  url: "https://yokota-cronos.com/tools/meander-calculator/"
+  title: "Meander E-textiles Calculator: meander coil garment calculator"
