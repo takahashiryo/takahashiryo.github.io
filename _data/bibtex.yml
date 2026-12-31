@@ -49,7 +49,8 @@
     title = {Dense-Joint-Based Obstacle-Aided Locomotion with a Joint-Repositionable Snake Robot},
     author = {K. Minomo and R. Takahashi and K. Yasui and Y. Nakashima and M. Yamamoto and A. Kanada},
     booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-    note = {To appear},
+    pages = {8883--8890},
+    doi = {10.1109/iros61738.2026.11776198},
     address = {Pittsburgh, USA},
     year = {2026},
     month = oct
@@ -59,7 +60,8 @@
     title = {Machine-knittable, Magnetically-Plug-n-Play E-Textile Prototyping},
     author = {Y. Li and R. Takahashi and W. Yukita and I. Wicaksono and K. Matsutani and Y. Iwamoto and S. Lee and T. Yokota and T. Someya and Y. Kawahara},
     booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-    note = {To appear},
+    pages = {3994--4000},
+    doi = {10.1109/iros61738.2026.11776184},
     address = {Pittsburgh, USA},
     year = {2026},
     month = oct
@@ -69,7 +71,8 @@
     title = {picoRing dual: ultralow-power bimanual ring controllers for everyday AR},
     author = {H. Yamamoto and Y. Li and Y. Kawahara and R. Takahashi},
     booktitle = {Proceedings of the 2026 ACM International Symposium on Wearable Computers (ISWC '26)},
-    note = {To appear},
+    pages = {201--208},
+    doi = {10.1145/3830727.3834815},
     year = {2026},
     month = oct
   }
